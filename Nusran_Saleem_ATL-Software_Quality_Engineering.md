@@ -1,6 +1,6 @@
 # **NUSRAN SALEEM** 
 
-nusransaleem@gmail.com   |   +94774742051   |   Dehiwala, WP 10350 
+nusransaleem@gmail.com   |   +94774742051   |   Colombo, Sri Lanka 
 
 ## **Websites, Portfolios, Profiles** 
 
